@@ -1,1 +1,1 @@
-Welcome to the Theorem-demonstrator wiki!
+# Theorem demonstrator Algorithm for  checking the inconsistency of a set  of clauses
