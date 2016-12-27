@@ -3,4 +3,4 @@
 
 # Author
 
-The project has been developed by [Mostefa Ben naceur](https://dz.linkedin.com/in/mostefabennaceurphd).
+The project has been developed by [Mostefa Ben naceur](https://www.linkedin.com/in/mostefabennaceurphd).
